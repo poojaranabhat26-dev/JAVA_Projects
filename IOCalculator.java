@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class IOCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Enter your name: ");
+        String name = sc.nextLine();
+        
+        System.out.print("Enter your age: ");
+        int age = sc.nextInt();
+        
+        // Formatted Output
+        System.out.printf("Summary: Hello %s, you are %d years old.%n", name, age);
+        
+        sc.close();
+    }
+}
